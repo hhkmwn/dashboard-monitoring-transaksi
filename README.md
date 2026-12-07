@@ -1,30 +1,19 @@
-# Dashboard Monitoring Transaksi
+# Tugas Besar, Dashboard Monitoring Transaksi
+Grafik dan Visualisasi Data (H555K), Muhammad Harits Hikmawan (411241110)
 
-Dashboard monitoring transaksi Dummy Transaksi (1.000 baris, 1-31 Januari 2026) dibuat dengan Python dan Streamlit. Tampilan tema gelap, peta Google Maps, filter Regional, dan pilihan periode sebulan penuh atau rentang tanggal.
+## Isi folder
+- 01-data: dummy_transaksi.csv (1.000 baris, 1-31 Januari 2026) dan
+  dummy_transaksi_1000.sql (CREATE DATABASE + CREATE TABLE + 1.000 INSERT).
+- 02-code: kode aplikasi Streamlit (app.py, peta.py, requirements.txt),
+  index.html (versi web interaktif, filter periode/area/provinsi/status/
+  kategori), indonesia.geojson, logo-undira.jpg, README.md.
+- 03-power-bi: Dashboard Monitoring Transaksi.pbix (file Power BI siap buka)
+  dan Tutorial Dashboard Monitoring Transaksi.pdf (panduan membuat file
+  .pbix dari nol).
+- 04-laporan: Laporan Tugas Besar (docx dan PDF).
+- 05-presentasi: Presentasi Tugas Besar (pptx dan PDF).
 
-## Fitur
-
-- 4 kartu KPI dan 1 kartu ringkasan status
-- Grafik tren harian (2 garis) dan 7 grafik
-- 2 peta Google Maps (per provinsi dan per kota) dengan gradasi hijau ke merah berdasarkan jumlah transaksi gagal
-- Filter Regional (Jawa, Sumatera, Kalimantan, Sulawesi, Bali dan Nusa Tenggara)
-- Pilihan periode: sebulan penuh atau rentang tanggal tertentu
-- Upload file CSV atau Excel baru dan unduh hasil filter sebagai CSV
-
-## Cara menjalankan
-
-1. Buat virtual environment: `py -m venv .venv`
-2. Aktifkan: `.venv\Scripts\activate`
-3. Instal library: `pip install -r requirements.txt`
-4. Jalankan: `streamlit run app.py`
-5. Buka http://localhost:8501 di browser
-
-## File
-
-- `app.py`: program dashboard
-- `peta.py`: fungsi pembuat peta (Folium, ubin Google Maps)
-- `dummy_transaksi.csv`: data transaksi
-- `indonesia.geojson`: batas 34 provinsi di Indonesia
-- `logo-undira.jpg`: logo Universitas Dian Nusantara
-
-Dibuat untuk Tugas Project Besar, Grafik dan Visualisasi Data (H555K), Universitas Dian Nusantara.
+## Tautan
+- Situs live: https://hhkmwn.github.io/dashboard-monitoring-transaksi/
+- Repo: https://github.com/hhkmwn/dashboard-monitoring-transaksi
+- Looker Studio: https://datastudio.google.com/reporting/6ca854cf-16c4-4aa9-93fc-cf95114b5b57/page/JK6EG
